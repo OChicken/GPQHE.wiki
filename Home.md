@@ -139,4 +139,4 @@ Welcome to the GPQHE wiki!
 </tr>
 </table>
 
-![MPI-RNS conversion](doc/NTT_MPI-RNS.png)
+![MPI-RNS conversion](https://github.com/OChicken/GPQHE/blob/dev/doc/NTT_MPI-RNS.png)
